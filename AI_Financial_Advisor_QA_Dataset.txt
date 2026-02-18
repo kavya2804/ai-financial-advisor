@@ -1,0 +1,91 @@
+1.  Q: How should a 25-year-old with high risk tolerance allocate
+    investments? A: A 25-year-old with high risk tolerance can allocate
+    approximately 75–85% to equities (stocks and equity ETFs), 5–10% to
+    bonds or debt funds, and 5–10% to cash or liquid funds. Since the
+    investment horizon is long, higher equity exposure allows growth
+    potential while managing liquidity needs.
+
+2.  Q: How much should I invest monthly to retire comfortably at 60? A:
+    The required monthly investment depends on your target retirement
+    corpus, expected inflation (5–6%), and expected return (10–12% for
+    equity-heavy portfolios). SIP calculations should ensure
+    inflation-adjusted financial independence by retirement age.
+
+3.  Q: How much emergency fund should I maintain? A: Maintain at least 6
+    months of essential living expenses if risk-averse or with
+    dependents. Moderate risk investors may maintain 4–6 months, while
+    high-risk investors may maintain 3–4 months.
+
+4.  Q: Should I invest via SIP or lump sum? A: SIP reduces timing risk
+    through rupee-cost averaging. Lump sum investing may be suitable
+    during significant market corrections when valuations are
+    attractive.
+
+5.  Q: Should I invest in ETFs instead of individual stocks? A: ETFs
+    provide diversification and lower volatility. Individual stocks may
+    offer higher return potential but carry higher concentration risk.
+
+6.  Q: Is it safe to invest during a market crash? A: Market downturns
+    may present long-term opportunities if you have sufficient emergency
+    funds and a long investment horizon aligned with your risk
+    tolerance.
+
+7.  Q: How often should I rebalance my portfolio? A: Rebalance every
+    6–12 months or when asset allocation deviates by more than 5% from
+    your target allocation.
+
+8.  Q: How does inflation affect my investments? A: Inflation reduces
+    purchasing power. Investments should aim to generate returns
+    exceeding inflation (typically 5–6%) to preserve real wealth.
+
+9.  Q: What does beta mean in investing? A: Beta measures a stock’s
+    volatility relative to the market. Beta >1 indicates higher
+    volatility; Beta <1 indicates lower volatility.
+
+10. Q: Why is diversification important? A: Diversification reduces
+    portfolio risk by spreading investments across assets, sectors, and
+    geographies, minimizing impact from a single asset’s poor
+    performance.
+
+11. Q: When should I increase debt allocation? A: Increase debt
+    allocation when nearing financial goals, during high volatility, or
+    when your risk tolerance decreases.
+
+12. Q: What is an expense ratio? A: The expense ratio is the annual
+    management fee charged by funds, expressed as a percentage of
+    assets. Lower expense ratios enhance long-term net returns.
+
+13. Q: Where should I invest for goals within 2 years? A: For short-term
+    goals, prioritize low-risk instruments like liquid funds, fixed
+    deposits, or short-term debt funds to preserve capital.
+
+14. Q: What is the best strategy for long-term wealth creation? A:
+    Consistent investing in diversified equity funds or ETFs via SIP,
+    periodic rebalancing, and long-term discipline supports wealth
+    accumulation.
+
+15. Q: How does financial news affect markets? A: Economic
+    announcements, earnings reports, and geopolitical events influence
+    short-term volatility, while long-term returns depend on
+    fundamentals.
+
+16. Q: What is a safe withdrawal rate in retirement? A: A safe
+    withdrawal rate is generally 3–4% annually to sustain retirement
+    income over 25–30 years.
+
+17. Q: How does currency fluctuation affect international investments?
+    A: Exchange rate changes impact foreign investment returns. Currency
+    depreciation may reduce returns, while appreciation may enhance
+    gains.
+
+18. Q: Should I invest heavily in one sector? A: Concentrated sector
+    exposure increases risk. Maintain diversified sector allocation to
+    reduce volatility.
+
+19. Q: How is my portfolio risk score calculated? A: Risk score is
+    derived from asset allocation, historical volatility, beta values,
+    asset correlation, and drawdown metrics.
+
+20. Q: Can AI guarantee returns on investments? A: No. AI provides
+    data-driven analysis based on historical and real-time data but
+    cannot guarantee future returns due to market uncertainty.
